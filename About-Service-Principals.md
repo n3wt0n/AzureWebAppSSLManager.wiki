@@ -3,7 +3,14 @@ A service principal is a Azure AD entry that can be used for unattended access t
 
 You can create a service principal in many different ways, we will just show how to do it manually through the portal. 
 
-### Create Service Principal Through PowerShell
+You need to have enough privileges in your Azure AAD to be able to succesfully create a Service Principal.
+
+### Create Service Principal via Azure CLI
+You can create one with the following command via Azure CLI. You can execute the command from any PC with the Azure CLI installed or from the [Azure Shell](http://shell.azure.com)
+```
+az ad sp create-for-rbac
+```
+### Create Service Principal via PowerShell
 If you want to do it with PowerShell I recommend this article and their script: http://blogs.msdn.com/b/visualstudioalm/archive/2015/10/04/automating-azure-resource-group-deployment-using-a-service-principal-in-visual-studio-online-build-release-management.aspx 
 
 ### Create Service Principal Through the Portal
