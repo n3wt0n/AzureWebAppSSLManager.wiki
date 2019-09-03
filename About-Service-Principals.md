@@ -5,7 +5,7 @@ You can create a service principal in many different ways, we will just show how
 
 You need to have enough privileges in your Azure AAD to be able to succesfully create a Service Principal.
 
-### Create Service Principal via Azure CLI
+### Create Service Principal via Azure CLI (recommended)
 You can create one with the following command via Azure CLI. You can execute the command from any PC with the Azure CLI installed or from the [Azure Shell](http://shell.azure.com)
 ```
 az ad sp create-for-rbac
